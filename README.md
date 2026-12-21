@@ -1,140 +1,70 @@
-# CYBERSTER // RED TEAM OPERATIONS  
-## WEEK 06 :: LATERAL MOVEMENT & NETWORK PIVOTING  
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=170&section=header&text=WEEK%2006%20LATERAL%20MOVEMENT&fontSize=36&fontColor=00ff9d&animation=fadeIn&fontAlignY=38&desc=Lateral%20Movement%20and%20Network%20Pivoting&descAlignY=58&descColor=ffffff" alt="WEEK 06 LATERAL MOVEMENT"></p>
 
----
+<p align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2600&pause=900&color=00FF9D&center=true&vCenter=true&width=640&lines=Learn.+Build.+Prove+it.;Findings+need+evidence+and+a+fix.;The+scanner+proposes.+The+evidence+disposes." alt="Typing SVG"></p>
 
-## [ OPERATOR PROFILE ]
+```mermaid
+flowchart LR
+  A["🎯 Target"] --> B["🛡️ Work"] --> C["📊 Evidence"] --> D["📄 Report + fix"]
+```
 
-- Name: Juraij Sadaqat  
-- ID: CSI-B1-617  
-- Program: Cybersecurity Internship (Red Team Track)  
-- Organization: Cyberster  
-- Module: Week 06 – Advanced Adversary Simulation  
-- Date: 13-04-2026  
+| 🏷️ | 🏷️ |
+|---|---|
+| <img alt="Docs" src="https://img.shields.io/badge/Docs-3776AB?style=for-the-badge&logoColor=white"> | <a href="https://github.com/juraijmughal378-png/Cyberster-Red-Team-Internship-Week-06-LATERAL-MOVEMENT-NETWORK-PIVOTING/stargazers"><img alt="GitHub stars" src="https://img.shields.io/github/stars/juraijmughal378-png/Cyberster-Red-Team-Internship-Week-06-LATERAL-MOVEMENT-NETWORK-PIVOTING?style=for-the-badge&color=yellow&logo=github&logoColor=black"></a> |
+| <img alt="Authorised only" src="https://img.shields.io/badge/Authorised%20targets-ONLY-critical?style=for-the-badge&logo=shield&logoColor=white"> | <img alt="Status" src="https://img.shields.io/badge/Status-Documented-brightgreen?style=for-the-badge"> |
 
----
+<p align="center"><a href="https://github.com/juraijmughal378-png/Cyberster-Red-Team-Internship-Week-06-LATERAL-MOVEMENT-NETWORK-PIVOTING"><img height="150" src="https://github-readme-stats.vercel.app/api/pin/?username=juraijmughal378-png&repo=Cyberster-Red-Team-Internship-Week-06-LATERAL-MOVEMENT-NETWORK-PIVOTING&theme=tokyonight&hide_border=true" alt="Repo stats"></a> <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=juraijmughal378-png&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages"></p>
 
-## [ MISSION OBJECTIVE ]
+> [!IMPORTANT]
+> 🚦 **About:** WEEK 06 :: LATERAL MOVEMENT & NETWORK PIVOTING
 
-This engagement simulates a controlled adversary-style penetration test inside a lab environment.
+## 🤔 Why
 
-Primary objectives included:
+WEEK 06 :: LATERAL MOVEMENT & NETWORK PIVOTING
 
-- Network reconnaissance and attack surface mapping  
-- Exploitation of vulnerable network services  
-- Establishing remote command execution  
-- Privilege escalation to SYSTEM/root level  
-- Credential harvesting from system memory and storage  
-- Password cracking using offline attack techniques  
-- Lateral movement and network pivoting simulation  
+**🐉 The scanner proposes. The evidence disposes.**
 
----
+## ✨ Highlights
 
-## [ TOOLCHAIN ]
+| | |
+|---|---|
+| 🛡️ | **Name: Juraij Sadaqat** |
+| 🔎 | **ID: CSI-B1-617** |
+| ⚙️ | **Program: Cybersecurity Internship (Red Team Track)** |
+| 📊 | **Organization: Cyberster** |
+| 🧪 | **Module: Week 06 – Advanced Adversary Simulation** |
+| 🔐 | **Date: 13-04-2026** |
+| 📄 | **Network reconnaissance and attack surface mapping** |
+| ✅ | **Exploitation of vulnerable network services** |
+| 🎯 | **Establishing remote command execution** |
+| 🧬 | **Privilege escalation to SYSTEM/root level** |
 
-- Nmap → Network discovery & enumeration  
-- Metasploit Framework → Exploitation & payload delivery  
-- Meterpreter → Post-exploitation control channel  
-- Impacket Suite → Remote SMB/WMI execution  
-- Evil-WinRM → Windows remote shell access  
-- xfreerdp → RDP session validation  
-- Proxychains → Traffic redirection  
-- SOCKS Proxy → Pivot tunnel creation  
-- Hashcat → GPU-based password cracking  
-- John the Ripper → Offline hash analysis  
+## 🚀 Quickstart
 
----
+```bash
+git clone https://github.com/juraijmughal378-png/Cyberster-Red-Team-Internship-Week-06-LATERAL-MOVEMENT-NETWORK-PIVOTING.git
+```
 
-## [ ENGAGEMENT SUMMARY ]
+<details><summary>📄 Full report & links</summary>
 
----
+- 🔗 [Repository](https://github.com/juraijmughal378-png/Cyberster-Red-Team-Internship-Week-06-LATERAL-MOVEMENT-NETWORK-PIVOTING)
 
-### // PHASE 01 — INITIAL COMPROMISE
+</details>
 
-A vulnerable Linux system was identified within the target network.
+## 🧭 Guardrails
 
-Exploitation of exposed services resulted in successful remote command execution and full system compromise.
+> [!WARNING]
+> Lab / authorised targets only — written permission before testing anything you do not own.
 
-Outcome:
-- Remote shell achieved  
-- Root-level access obtained  
-- System fully controlled  
+- ✅ **Authorised targets only**
+- 🪪 **Honest evidence** — results labelled as observed, nothing inflated
+- 📄 **Fix included** — findings carry remediation, not just problems
 
----
+## 👥 Contributors
 
-### // PHASE 02 — NETWORK PIVOTING
+<p align="center"><a href="https://github.com/juraijmughal378-png"><img src="https://github.com/juraijmughal378-png.png?size=80" width="70" alt="Juraij Sadaqat"></a></p>
 
-A compromised host was converted into a pivot node for internal network access.
+<p align="center">🐉 <b><a href="https://github.com/juraijmughal378-png">Juraij Sadaqat</a></b> — author, Web Application Penetration Tester | CEH · <a href="https://juraijmughal378-png.github.io/juraij-cyber-portfolio/">Portfolio</a></p>
 
-Traffic redirection mechanisms were configured to tunnel requests through the compromised system.
+<p align="center"><img src="https://github-readme-activity-graph.vercel.app/graph?username=juraijmughal378-png&theme=tokyo-night&hide_border=true&area=true" alt="Contribution activity"></p>
 
-Outcome:
-- Internal network access established  
-- Proxy-based traffic routing enabled  
-- Internal services successfully reached  
-
----
-
-### // PHASE 03 — CREDENTIAL HARVESTING
-
-Post-exploitation analysis focused on extracting authentication material from compromised systems.
-
-Collected artifacts included:
-- NTLM password hashes  
-- SAM database credentials  
-- LSA secrets  
-- Stored configuration credentials  
-
-Offline cracking techniques were applied to recover plaintext credentials.
-
-Outcome:
-- Credential extraction completed  
-- Password recovery demonstrated  
-- Credential reuse risk validated  
-
----
-
-### // PHASE 04 — WINDOWS COMPROMISE
-
-A Windows 7 system was targeted and exploited using known attack vectors via Metasploit Framework.
-
-System-level privileges were obtained, allowing full administrative control and credential access.
-
-Outcome:
-- SYSTEM-level access achieved  
-- Local account hashes extracted  
-- System enumeration completed  
-
----
-
-## [ IMPACT ASSESSMENT ]
-
-- Full attack chain executed successfully  
-- Multi-host compromise demonstrated  
-- Credential extraction and reuse confirmed  
-- Internal network traversal achieved  
-- Privilege escalation validated  
-
----
-
-## [ REPORT ARTIFACT ]
-
-Full technical documentation available here:
-
-👉 https://github.com/juraijmughal378-png/Cyberster-Red-Team-Internship-Week-06-LATERAL-MOVEMENT-NETWORK-PIVOTING/blob/main/Juraij%2006.docx  
-
----
-
-## [ SECURITY OBSERVATIONS ]
-
-- Legacy systems remain highly exploitable  
-- Weak credential storage increases breach impact  
-- Lack of network segmentation enables lateral movement  
-- Improper patching leads to full system compromise risk  
-
----
-
-## [ FINAL STATUS ]
-
-OPERATION COMPLETED SUCCESSFULLY  
-RED TEAM OBJECTIVES ACHIEVED  
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=90&section=footer" alt="footer"></p>
